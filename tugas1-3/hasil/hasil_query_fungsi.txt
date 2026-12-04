@@ -1,0 +1,9 @@
+baris 1: @modul = os
+-
+baris 2: @modul = sys
+-
+baris 3: @modul = pathlib
+-
+baris 4: @modul = math
+-
+total cocok: 4

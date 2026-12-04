@@ -1,0 +1,7 @@
+baris 12: @fn = print
+baris 12: @args = ("halo", nama)
+-
+baris 21: @fn = print
+baris 21: @args = ("...")
+-
+total cocok: 2
